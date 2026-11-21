@@ -2,12 +2,12 @@
 
 A point-in-time comparison of [Toronto Centreline (TCL)](https://open.toronto.ca/dataset/toronto-centreline-tcl/)
 road segments against named highway ways in [OpenStreetMap](https://www.openstreetmap.org/),
-joined by normalized street name. Live page: <https://skfd.github.io/toronto-streets-osm/>.
+joined by normalized street name. Live page: <https://toronto-maps.github.io/toronto-streets-osm/>.
 
 Sister projects in `~/Code/`:
 
-- [`toronto-addresses-import`](https://github.com/skfd/toronto-addresses-import) — daily change tracker for Toronto address points.
-- [`toronto-2-address-import`](https://github.com/skfd/toronto-2-address-import) — proposes the missing addresses to OSM via a manual review queue + uploader.
+- [`toronto-addresses-import`](https://github.com/toronto-maps/toronto-addresses-import) — daily change tracker for Toronto address points.
+- [`toronto-2-address-import`](https://github.com/toronto-maps/toronto-2-address-import) — proposes the missing addresses to OSM via a manual review queue + uploader.
 
 This project is **read-only**: it never edits OSM. The output is a data quality view.
 
@@ -107,7 +107,7 @@ whatever Geofabrik has published by then.
 Each run adds the month's statistics: one row of totals in `docs/history.jsonl`,
 dated by the OSM extract it compared (a rerun on the same extract replaces that
 row), committed as `data YYYY-MM-DD` and charted at
-[`/history.html`](https://skfd.github.io/toronto-streets-osm/history.html) — see
+[`/history.html`](https://toronto-maps.github.io/toronto-streets-osm/history.html) — see
 [History](#history). The record is committed, so a fresh clone already has it.
 
 ## Data sources & attribution
