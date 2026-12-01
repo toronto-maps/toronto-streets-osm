@@ -166,11 +166,11 @@
       <p class="header-meta">
         <a href="https://open.toronto.ca/dataset/toronto-centreline-tcl/">Toronto Centreline (TCL)</a>
         vs OSM <code>highway=*</code> ways with <code>name=*</code>, joined by normalized name.
-        Computed 2026-11-01T18:47:01.233818+00:00 ·
-        TCL <code>centreline-2026-10-30.geojson</code> ·
-        OSM extract 2026-10-31T21:23:06+00:00 ·
-        TCL streets <strong>13331</strong> ·
-        OSM streets <strong>10822</strong>
+        Computed 2026-12-01T18:46:20.024756+00:00 ·
+        TCL <code>centreline-2026-12-01.geojson</code> ·
+        OSM extract 2026-11-30T21:26:17+00:00 ·
+        TCL streets <strong>13330</strong> ·
+        OSM streets <strong>10825</strong>
       </p>
     </div>
     <span class="header-right">
@@ -248,13 +248,13 @@
   <div class="app">
     <aside class="list-pane">
       <nav class="tabs">
-        <button class="active lead" data-tab="missing">Local streets (35)</button>
+        <button class="active lead" data-tab="missing">Local streets (32)</button>
         <button class="lead" data-tab="extra">Extra in OSM (565)</button>
-        <button class="lead" data-tab="missing-private">Private (205)</button>
+        <button class="lead" data-tab="missing-private">Private (204)</button>
         <button data-tab="missing-major">Major arterials (52)</button>
         <button data-tab="missing-ln">Laneways (2251)</button>
         <button data-tab="missing-ramp">Ramps (531)</button>
-        <button data-tab="matched">Matched (10257)</button>
+        <button data-tab="matched">Matched (10260)</button>
       </nav>
 
       <section id="tab-missing" class="pane-section active">
@@ -267,12 +267,6 @@
         <table id="missing-table">
           <thead><tr><th>Street (TCL)</th><th>Class</th><th class="num">TCL segments</th></tr></thead>
           <tbody>
-            
-            <tr class="selectable" data-norm="AREN LEVY LN" data-kind="missing" data-letter="A">
-              <td>Aren Levy Lane <span class="muted">· <code>AREN LEVY LN</code></span></td>
-              <td class="muted">Laneway</td>
-              <td class="num">1</td>
-            </tr>
             
             <tr class="selectable" data-norm="BELSHAW PL" data-kind="missing" data-letter="B">
               <td>Belshaw Pl <span class="muted">· <code>BELSHAW PL</code></span></td>
@@ -442,12 +436,6 @@
               <td class="num">1</td>
             </tr>
             
-            <tr class="selectable" data-norm="TARMOLA PK CT" data-kind="missing" data-letter="T">
-              <td>Tarmola Park Crt <span class="muted">· <code>TARMOLA PK CT</code></span> <span class="pill pending">Pending</span></td>
-              <td class="muted">Pending</td>
-              <td class="num">1</td>
-            </tr>
-            
             <tr class="selectable" data-norm="THANE MURRAY WAY" data-kind="missing" data-letter="T">
               <td>Thane Murray Way <span class="muted">· <code>THANE MURRAY WAY</code></span> <span class="pill pending">Pending</span></td>
               <td class="muted">Pending</td>
@@ -470,12 +458,6 @@
               <td>Wild Rose Gdns <span class="muted">· <code>WILD ROSE GDNS</code></span> <span class="pill pending">Pending</span></td>
               <td class="muted">Pending</td>
               <td class="num">1</td>
-            </tr>
-            
-            <tr class="selectable" data-norm="ZACHARY CT" data-kind="missing" data-letter="Z">
-              <td>Zachary Crt <span class="muted">· <code>ZACHARY CT</code></span></td>
-              <td class="muted">Laneway</td>
-              <td class="num">2</td>
             </tr>
             
           </tbody>
@@ -5096,12 +5078,6 @@
               <td>99 Brimwood Blvd <span class="muted">· <code>99 BRIMWOOD BLVD</code></span></td>
               <td class="muted">Other</td>
               <td class="num">3</td>
-            </tr>
-            
-            <tr class="selectable" data-norm="BASCULE BDGE" data-kind="missing" data-letter="B">
-              <td>Bascule Bdge <span class="muted">· <code>BASCULE BDGE</code></span></td>
-              <td class="muted">Collector</td>
-              <td class="num">2</td>
             </tr>
             
             <tr class="selectable" data-norm="BOB ELLIS WAY" data-kind="missing" data-letter="B">
@@ -18924,6 +18900,12 @@
               <td class="num">1</td>
             </tr>
             
+            <tr class="selectable" data-norm="500-526 RENFORTH DR" data-kind="extra" data-letter="5">
+              <td>500-526 Renforth Drive <span class="muted">· <code>500-526 RENFORTH DR</code></span></td>
+              <td><code>residential</code></td>
+              <td class="num">1</td>
+            </tr>
+            
             <tr class="selectable" data-norm="56-88 CASSANDRA BLVD" data-kind="extra" data-letter="5">
               <td>56-88 Cassandra Boulevard <span class="muted">· <code>56-88 CASSANDRA BLVD</code></span></td>
               <td><code>service</code></td>
@@ -19209,7 +19191,7 @@
             <tr class="selectable" data-norm="BEAVER FLATS" data-kind="extra" data-letter="B">
               <td>Beaver Flats <span class="muted">· <code>BEAVER FLATS</code></span></td>
               <td><code>path</code></td>
-              <td class="num">3</td>
+              <td class="num">4</td>
             </tr>
             
             <tr class="selectable" data-norm="BEECH FOREST DR" data-kind="extra" data-letter="B">
@@ -19221,12 +19203,6 @@
             <tr class="selectable" data-norm="BERMONDSY SERVICE RD" data-kind="extra" data-letter="B">
               <td>Bermondsy Service Road <span class="muted">· <code>BERMONDSY SERVICE RD</code></span></td>
               <td><code>service</code></td>
-              <td class="num">1</td>
-            </tr>
-            
-            <tr class="selectable" data-norm="BETTY SUTHERLAND TRL" data-kind="extra" data-letter="B">
-              <td>Betty Sutherland Trail <span class="muted">· <code>BETTY SUTHERLAND TRL</code></span></td>
-              <td><code>construction</code></td>
               <td class="num">1</td>
             </tr>
             
@@ -19530,6 +19506,12 @@
               <td class="num">2</td>
             </tr>
             
+            <tr class="selectable" data-norm="CONCOURSE" data-kind="extra" data-letter="C">
+              <td>Concourse <span class="muted">· <code>CONCOURSE</code></span></td>
+              <td><code>footway</code></td>
+              <td class="num">2</td>
+            </tr>
+            
             <tr class="selectable" data-norm="CONCOURSE LEVEL" data-kind="extra" data-letter="C">
               <td>Concourse Level <span class="muted">· <code>CONCOURSE LEVEL</code></span></td>
               <td><code>footway</code></td>
@@ -19622,7 +19604,7 @@
             
             <tr class="selectable" data-norm="DAVID C ONLEY TRL" data-kind="extra" data-letter="D">
               <td>David C. Onley Trail <span class="muted">· <code>DAVID C ONLEY TRL</code></span></td>
-              <td><code>pedestrian</code></td>
+              <td><code>footway</code></td>
               <td class="num">2</td>
             </tr>
             
@@ -20175,12 +20157,12 @@
             <tr class="selectable" data-norm="HWY 27" data-kind="extra" data-letter="H">
               <td>Highway 27 <span class="muted">· <code>HWY 27</code></span></td>
               <td><code>motorway</code></td>
-              <td class="num">107</td>
+              <td class="num">108</td>
             </tr>
             
             <tr class="selectable" data-norm="HWY 2A" data-kind="extra" data-letter="H">
               <td>Highway 2A <span class="muted">· <code>HWY 2A</code></span></td>
-              <td><code>motorway</code></td>
+              <td><code>primary</code></td>
               <td class="num">13</td>
             </tr>
             
@@ -20307,7 +20289,7 @@
             <tr class="selectable" data-norm="JENNA K MORRISON MEMORIAL REFLEXOLOGY FOOTPATH" data-kind="extra" data-letter="J">
               <td>Jenna K Morrison Memorial Reflexology Footpath <span class="muted">· <code>JENNA K MORRISON MEMORIAL REFLEXOLOGY FOOTPATH</code></span></td>
               <td><code>footway</code></td>
-              <td class="num">2</td>
+              <td class="num">1</td>
             </tr>
             
             <tr class="selectable" data-norm="JOEL WEEKS PK TRL" data-kind="extra" data-letter="J">
@@ -20547,7 +20529,7 @@
             <tr class="selectable" data-norm="MARILYN BELL PK PROMENADE" data-kind="extra" data-letter="M">
               <td>Marilyn Bell Park Promenade <span class="muted">· <code>MARILYN BELL PK PROMENADE</code></span></td>
               <td><code>footway</code></td>
-              <td class="num">1</td>
+              <td class="num">2</td>
             </tr>
             
             <tr class="selectable" data-norm="MARKET LN PK" data-kind="extra" data-letter="M">
@@ -20865,7 +20847,7 @@
             <tr class="selectable" data-norm="PATH MAIN ROUTE" data-kind="extra" data-letter="P">
               <td>PATH Main Route <span class="muted">· <code>PATH MAIN ROUTE</code></span></td>
               <td><code>footway</code></td>
-              <td class="num">77</td>
+              <td class="num">79</td>
             </tr>
             
             <tr class="selectable" data-norm="PATH TO LOBBY" data-kind="extra" data-letter="P">
@@ -21022,12 +21004,6 @@
               <td>Queensway East <span class="muted">· <code>QUEENSWAY E</code></span></td>
               <td><code>secondary</code></td>
               <td class="num">1</td>
-            </tr>
-            
-            <tr class="selectable" data-norm="QUEUE FOR PANDA EXHIBIT" data-kind="extra" data-letter="Q">
-              <td>Queue for Panda Exhibit <span class="muted">· <code>QUEUE FOR PANDA EXHIBIT</code></span></td>
-              <td><code>footway</code></td>
-              <td class="num">3</td>
             </tr>
             
             <tr class="selectable" data-norm="RAMP" data-kind="extra" data-letter="R">
@@ -21418,6 +21394,12 @@
               <td>Spring Creek Trail <span class="muted">· <code>SPRING CREEK TRL</code></span></td>
               <td><code>footway</code></td>
               <td class="num">1</td>
+            </tr>
+            
+            <tr class="selectable" data-norm="ST REGIS CRES S" data-kind="extra" data-letter="S">
+              <td>St Regis Crescent South <span class="muted">· <code>ST REGIS CRES S</code></span></td>
+              <td><code>tertiary</code></td>
+              <td class="num">2</td>
             </tr>
             
             <tr class="selectable" data-norm="ST ANDREW STATION CONCOURSE" data-kind="extra" data-letter="S">
@@ -22167,12 +22149,6 @@
             <tr class="selectable" data-norm="YRT PLATFORMS (FINCH STATION)" data-kind="extra" data-letter="Y">
               <td>YRT Platforms (Finch Station) <span class="muted">· <code>YRT PLATFORMS (FINCH STATION)</code></span></td>
               <td><code>footway</code></td>
-              <td class="num">1</td>
-            </tr>
-            
-            <tr class="selectable" data-norm="ZACHARY CRES" data-kind="extra" data-letter="Z">
-              <td>Zachary Crescent <span class="muted">· <code>ZACHARY CRES</code></span></td>
-              <td><code>service</code></td>
               <td class="num">1</td>
             </tr>
             
@@ -24020,7 +23996,7 @@
               <td><code>ALLANFORD RD</code></td>
               <td>Allanford Rd</td>
               <td>Allanford Road</td>
-              <td><code>residential</code></td>
+              <td><code>tertiary</code></td>
               <td class="num">9</td>
               <td class="num">5</td>
             </tr>
@@ -25082,7 +25058,7 @@
               <td><code>ANTIBES DR</code></td>
               <td>Antibes Dr</td>
               <td>Antibes Drive</td>
-              <td><code>residential</code></td>
+              <td><code>tertiary</code></td>
               <td class="num">18</td>
               <td class="num">8</td>
             </tr>
@@ -25370,7 +25346,7 @@
               <td><code>ARAGON AVE</code></td>
               <td>Aragon Ave</td>
               <td>Aragon Avenue</td>
-              <td><code>residential</code></td>
+              <td><code>tertiary</code></td>
               <td class="num">5</td>
               <td class="num">3</td>
             </tr>
@@ -25663,6 +25639,15 @@
               <td class="num">2</td>
             </tr>
             
+            <tr class="selectable" data-norm="AREN LEVY LN" data-kind="matched" data-letter="A">
+              <td><code>AREN LEVY LN</code></td>
+              <td>Aren Levy Lane</td>
+              <td>Aren Levy Lane</td>
+              <td><code>unclassified</code></td>
+              <td class="num">1</td>
+              <td class="num">1</td>
+            </tr>
+            
             <tr class="selectable" data-norm="ARENA ST" data-kind="matched" data-letter="A">
               <td><code>ARENA ST</code></td>
               <td>Arena St</td>
@@ -25766,9 +25751,9 @@
               <td><code>ARKONA DR</code></td>
               <td>Arkona Dr</td>
               <td>Arkona Drive</td>
-              <td><code>residential</code></td>
+              <td><code>tertiary</code></td>
               <td class="num">4</td>
-              <td class="num">2</td>
+              <td class="num">3</td>
             </tr>
             
             <tr class="selectable" data-norm="ARKWRIGHT ST" data-kind="matched" data-letter="A">
@@ -26218,7 +26203,7 @@
               <td>Ashfield Drive</td>
               <td><code>residential</code></td>
               <td class="num">7</td>
-              <td class="num">1</td>
+              <td class="num">2</td>
             </tr>
             
             <tr class="selectable" data-norm="ASHFORD DR" data-kind="matched" data-letter="A">
@@ -26423,7 +26408,7 @@
               <td><code>ASSEMBLY LN</code></td>
               <td>Assembly Lane</td>
               <td>Assembly Lane</td>
-              <td><code>construction</code></td>
+              <td><code>residential</code></td>
               <td class="num">1</td>
               <td class="num">1</td>
             </tr>
@@ -26749,7 +26734,7 @@
               <td>Augusta Avenue</td>
               <td><code>residential</code></td>
               <td class="num">20</td>
-              <td class="num">11</td>
+              <td class="num">12</td>
             </tr>
             
             <tr class="selectable" data-norm="AUGUSTA SQ" data-kind="matched" data-letter="A">
@@ -26775,7 +26760,7 @@
               <td>Aukland Rd</td>
               <td>Aukland Road</td>
               <td><code>tertiary</code></td>
-              <td class="num">2</td>
+              <td class="num">3</td>
               <td class="num">5</td>
             </tr>
             
@@ -27503,7 +27488,7 @@
               <td><code>BAKERSFIELD ST</code></td>
               <td>Bakersfield St</td>
               <td>Bakersfield Street</td>
-              <td><code>unclassified</code></td>
+              <td><code>tertiary</code></td>
               <td class="num">3</td>
               <td class="num">4</td>
             </tr>
@@ -28639,7 +28624,7 @@
               <td>Bathurst Street</td>
               <td><code>secondary</code></td>
               <td class="num">200</td>
-              <td class="num">263</td>
+              <td class="num">268</td>
             </tr>
             
             <tr class="selectable" data-norm="BATTENBERG AVE" data-kind="matched" data-letter="B">
@@ -29537,9 +29522,9 @@
               <td><code>BELLAMY RD S</code></td>
               <td>Bellamy Rd S</td>
               <td>Bellamy Road South</td>
-              <td><code>residential</code></td>
+              <td><code>tertiary</code></td>
               <td class="num">10</td>
-              <td class="num">6</td>
+              <td class="num">4</td>
             </tr>
             
             <tr class="selectable" data-norm="BELLBROOK RD" data-kind="matched" data-letter="B">
@@ -31789,7 +31774,7 @@
               <td>Bloor Street West</td>
               <td><code>primary</code></td>
               <td class="num">195</td>
-              <td class="num">308</td>
+              <td class="num">307</td>
             </tr>
             
             <tr class="selectable" data-norm="BLOORLEA CRES" data-kind="matched" data-letter="B">
@@ -31888,7 +31873,7 @@
               <td>Blue Jays Way</td>
               <td><code>tertiary</code></td>
               <td class="num">13</td>
-              <td class="num">11</td>
+              <td class="num">12</td>
             </tr>
             
             <tr class="selectable" data-norm="BLUE LAGOON CT" data-kind="matched" data-letter="B">
@@ -33013,7 +32998,7 @@
               <td>Brad Street</td>
               <td><code>residential</code></td>
               <td class="num">1</td>
-              <td class="num">1</td>
+              <td class="num">2</td>
             </tr>
             
             <tr class="selectable" data-norm="BRADBROOK RD" data-kind="matched" data-letter="B">
@@ -34102,7 +34087,7 @@
               <td>Brimley Road</td>
               <td><code>secondary</code></td>
               <td class="num">92</td>
-              <td class="num">124</td>
+              <td class="num">128</td>
             </tr>
             
             <tr class="selectable" data-norm="BRIMLEY RD S" data-kind="matched" data-letter="B">
@@ -34363,7 +34348,7 @@
               <td>Brock Avenue</td>
               <td><code>residential</code></td>
               <td class="num">34</td>
-              <td class="num">11</td>
+              <td class="num">12</td>
             </tr>
             
             <tr class="selectable" data-norm="BROCK CRES" data-kind="matched" data-letter="B">
@@ -34514,7 +34499,7 @@
               <td><code>BROOKE AVE</code></td>
               <td>Brooke Ave</td>
               <td>Brooke Avenue</td>
-              <td><code>residential</code></td>
+              <td><code>tertiary</code></td>
               <td class="num">14</td>
               <td class="num">11</td>
             </tr>
@@ -35487,7 +35472,7 @@
               <td>Burndale Ave</td>
               <td>Burndale Avenue</td>
               <td><code>residential</code></td>
-              <td class="num">5</td>
+              <td class="num">4</td>
               <td class="num">2</td>
             </tr>
             
@@ -35981,7 +35966,7 @@
               <td><code>CACTUS AVE</code></td>
               <td>Cactus Ave</td>
               <td>Cactus Avenue</td>
-              <td><code>residential</code></td>
+              <td><code>tertiary</code></td>
               <td class="num">12</td>
               <td class="num">5</td>
             </tr>
@@ -36710,7 +36695,7 @@
               <td><code>CANMORE BLVD</code></td>
               <td>Canmore Blvd</td>
               <td>Canmore Boulevard</td>
-              <td><code>residential</code></td>
+              <td><code>tertiary</code></td>
               <td class="num">10</td>
               <td class="num">2</td>
             </tr>
@@ -37736,7 +37721,7 @@
               <td><code>CASS AVE</code></td>
               <td>Cass Ave</td>
               <td>Cass Avenue</td>
-              <td><code>residential</code></td>
+              <td><code>tertiary</code></td>
               <td class="num">14</td>
               <td class="num">15</td>
             </tr>
@@ -38276,7 +38261,7 @@
               <td><code>CEDARCROFT BLVD</code></td>
               <td>Cedarcroft Blvd</td>
               <td>Cedarcroft Boulevard</td>
-              <td><code>residential</code></td>
+              <td><code>tertiary</code></td>
               <td class="num">2</td>
               <td class="num">1</td>
             </tr>
@@ -38510,7 +38495,7 @@
               <td><code>CERAMIC RD</code></td>
               <td>Ceramic Rd</td>
               <td>Ceramic Road</td>
-              <td><code>unclassified</code></td>
+              <td><code>tertiary</code></td>
               <td class="num">4</td>
               <td class="num">2</td>
             </tr>
@@ -40841,9 +40826,9 @@
               <td><code>CLONMORE DR</code></td>
               <td>Clonmore Dr</td>
               <td>Clonmore Drive</td>
-              <td><code>residential</code></td>
+              <td><code>tertiary</code></td>
               <td class="num">13</td>
-              <td class="num">10</td>
+              <td class="num">11</td>
             </tr>
             
             <tr class="selectable" data-norm="CLOSSON DR" data-kind="matched" data-letter="C">
@@ -41489,7 +41474,7 @@
               <td><code>COLLEGIATE RD</code></td>
               <td>Collegiate Rd <span class="pill pending">Pending</span></td>
               <td>Collegiate Road</td>
-              <td><code>construction</code></td>
+              <td><code>residential</code></td>
               <td class="num">1</td>
               <td class="num">1</td>
             </tr>
@@ -42542,7 +42527,7 @@
               <td><code>CORNWALLIS DR</code></td>
               <td>Cornwallis Dr</td>
               <td>Cornwallis Drive</td>
-              <td><code>tertiary</code></td>
+              <td><code>residential</code></td>
               <td class="num">6</td>
               <td class="num">2</td>
             </tr>
@@ -42578,7 +42563,7 @@
               <td><code>CORONET RD</code></td>
               <td>Coronet Rd</td>
               <td>Coronet Road</td>
-              <td><code>residential</code></td>
+              <td><code>unclassified</code></td>
               <td class="num">1</td>
               <td class="num">1</td>
             </tr>
@@ -42796,7 +42781,7 @@
               <td>Cottage Lane</td>
               <td><code>service</code></td>
               <td class="num">3</td>
-              <td class="num">3</td>
+              <td class="num">2</td>
             </tr>
             
             <tr class="selectable" data-norm="COTTESWOOD PL" data-kind="matched" data-letter="C">
@@ -44082,7 +44067,7 @@
               <td>Cuffley Cres N</td>
               <td>Cuffley Crescent North</td>
               <td><code>residential</code></td>
-              <td class="num">3</td>
+              <td class="num">1</td>
               <td class="num">1</td>
             </tr>
             
@@ -44091,7 +44076,7 @@
               <td>Cuffley Cres S</td>
               <td>Cuffley Crescent South</td>
               <td><code>residential</code></td>
-              <td class="num">4</td>
+              <td class="num">3</td>
               <td class="num">2</td>
             </tr>
             
@@ -44144,7 +44129,7 @@
               <td><code>CUMBER AVE</code></td>
               <td>Cumber Ave</td>
               <td>Cumber Avenue</td>
-              <td><code>residential</code></td>
+              <td><code>tertiary</code></td>
               <td class="num">3</td>
               <td class="num">3</td>
             </tr>
@@ -45846,7 +45831,7 @@
               <td>Delano Pl</td>
               <td>Delano Place</td>
               <td><code>residential</code></td>
-              <td class="num">4</td>
+              <td class="num">3</td>
               <td class="num">1</td>
             </tr>
             
@@ -46223,7 +46208,7 @@
               <td><code>DENNETT DR</code></td>
               <td>Dennett Dr</td>
               <td>Dennett Drive</td>
-              <td><code>residential</code></td>
+              <td><code>tertiary</code></td>
               <td class="num">5</td>
               <td class="num">1</td>
             </tr>
@@ -46846,7 +46831,7 @@
               <td>Dixon Road</td>
               <td><code>secondary</code></td>
               <td class="num">42</td>
-              <td class="num">105</td>
+              <td class="num">107</td>
             </tr>
             
             <tr class="selectable" data-norm="DOBBIN RD" data-kind="matched" data-letter="D">
@@ -47953,7 +47938,7 @@
               <td>Drewry Avenue</td>
               <td><code>tertiary</code></td>
               <td class="num">18</td>
-              <td class="num">8</td>
+              <td class="num">7</td>
             </tr>
             
             <tr class="selectable" data-norm="DREXEL RD" data-kind="matched" data-letter="D">
@@ -48221,7 +48206,7 @@
               <td><code>DUFFLAW RD</code></td>
               <td>Dufflaw Rd</td>
               <td>Dufflaw Road</td>
-              <td><code>tertiary</code></td>
+              <td><code>unclassified</code></td>
               <td class="num">2</td>
               <td class="num">2</td>
             </tr>
@@ -48438,7 +48423,7 @@
               <td>Dundas St W</td>
               <td>Dundas Street West</td>
               <td><code>secondary</code></td>
-              <td class="num">197</td>
+              <td class="num">196</td>
               <td class="num">258</td>
             </tr>
             
@@ -48996,7 +48981,7 @@
               <td>East Haven Dr</td>
               <td>East Haven Drive</td>
               <td><code>residential</code></td>
-              <td class="num">4</td>
+              <td class="num">3</td>
               <td class="num">4</td>
             </tr>
             
@@ -50094,7 +50079,7 @@
               <td>Eglinton Ave W</td>
               <td>Eglinton Avenue West</td>
               <td><code>primary</code></td>
-              <td class="num">156</td>
+              <td class="num">155</td>
               <td class="num">287</td>
             </tr>
             
@@ -50365,7 +50350,7 @@
               <td>Elise Terrace</td>
               <td><code>residential</code></td>
               <td class="num">1</td>
-              <td class="num">1</td>
+              <td class="num">3</td>
             </tr>
             
             <tr class="selectable" data-norm="ELIZABETH ST" data-kind="matched" data-letter="E">
@@ -50444,7 +50429,7 @@
               <td><code>ELLERSLIE AVE</code></td>
               <td>Ellerslie Ave</td>
               <td>Ellerslie Avenue</td>
-              <td><code>residential</code></td>
+              <td><code>tertiary</code></td>
               <td class="num">14</td>
               <td class="num">6</td>
             </tr>
@@ -50508,7 +50493,7 @@
               <td>Ellis Ave</td>
               <td>Ellis Avenue</td>
               <td><code>tertiary</code></td>
-              <td class="num">16</td>
+              <td class="num">15</td>
               <td class="num">16</td>
             </tr>
             
@@ -51236,7 +51221,7 @@
               <td><code>ENGLEMOUNT AVE</code></td>
               <td>Englemount Ave</td>
               <td>Englemount Avenue</td>
-              <td><code>tertiary</code></td>
+              <td><code>residential</code></td>
               <td class="num">11</td>
               <td class="num">6</td>
             </tr>
@@ -52201,7 +52186,7 @@
               <td>Fairford Avenue</td>
               <td><code>residential</code></td>
               <td class="num">7</td>
-              <td class="num">5</td>
+              <td class="num">6</td>
             </tr>
             
             <tr class="selectable" data-norm="FAIRGATE CS" data-kind="matched" data-letter="F">
@@ -52478,7 +52463,7 @@
               <td><code>FALLINGBROOK RD</code></td>
               <td>Fallingbrook Rd</td>
               <td>Fallingbrook Road</td>
-              <td><code>residential</code></td>
+              <td><code>tertiary</code></td>
               <td class="num">9</td>
               <td class="num">7</td>
             </tr>
@@ -53425,7 +53410,7 @@
               <td>Fifeshire Road</td>
               <td><code>tertiary</code></td>
               <td class="num">8</td>
-              <td class="num">11</td>
+              <td class="num">12</td>
             </tr>
             
             <tr class="selectable" data-norm="FIFTEENTH ST" data-kind="matched" data-letter="F">
@@ -53497,7 +53482,7 @@
               <td>Finch Avenue West</td>
               <td><code>secondary</code></td>
               <td class="num">98</td>
-              <td class="num">286</td>
+              <td class="num">287</td>
             </tr>
             
             <tr class="selectable" data-norm="FINCHDENE SQ" data-kind="matched" data-letter="F">
@@ -53711,9 +53696,9 @@
               <td><code>FISHERVILLE RD</code></td>
               <td>Fisherville Rd</td>
               <td>Fisherville Road</td>
-              <td><code>residential</code></td>
+              <td><code>tertiary</code></td>
               <td class="num">10</td>
-              <td class="num">6</td>
+              <td class="num">5</td>
             </tr>
             
             <tr class="selectable" data-norm="FISHERY RD" data-kind="matched" data-letter="F">
@@ -53730,7 +53715,7 @@
               <td>Fishleigh Dr</td>
               <td>Fishleigh Drive</td>
               <td><code>residential</code></td>
-              <td class="num">5</td>
+              <td class="num">4</td>
               <td class="num">4</td>
             </tr>
             
@@ -56339,7 +56324,7 @@
               <td><code>GENERATION BLVD</code></td>
               <td>Generation Blvd</td>
               <td>Generation Boulevard</td>
-              <td><code>tertiary</code></td>
+              <td><code>residential</code></td>
               <td class="num">7</td>
               <td class="num">8</td>
             </tr>
@@ -57410,9 +57395,9 @@
               <td><code>GLEN WATFORD DR</code></td>
               <td>Glen Watford Dr</td>
               <td>Glen Watford Drive</td>
-              <td><code>residential</code></td>
+              <td><code>tertiary</code></td>
               <td class="num">6</td>
-              <td class="num">1</td>
+              <td class="num">2</td>
             </tr>
             
             <tr class="selectable" data-norm="GLEN WILLOW PL" data-kind="matched" data-letter="G">
@@ -57762,7 +57747,7 @@
               <td>Glenholme Ave</td>
               <td>Glenholme Avenue</td>
               <td><code>tertiary</code></td>
-              <td class="num">28</td>
+              <td class="num">27</td>
               <td class="num">10</td>
             </tr>
             
@@ -57942,7 +57927,7 @@
               <td>Glenthorne Dr</td>
               <td>Glenthorne Drive</td>
               <td><code>residential</code></td>
-              <td class="num">7</td>
+              <td class="num">6</td>
               <td class="num">6</td>
             </tr>
             
@@ -58509,7 +58494,7 @@
               <td>Goodwood Park Crt</td>
               <td>Goodwood Park Court</td>
               <td><code>residential</code></td>
-              <td class="num">4</td>
+              <td class="num">3</td>
               <td class="num">3</td>
             </tr>
             
@@ -59237,7 +59222,7 @@
               <td><code>GRANTBROOK ST</code></td>
               <td>Grantbrook St</td>
               <td>Grantbrook Street</td>
-              <td><code>residential</code></td>
+              <td><code>tertiary</code></td>
               <td class="num">9</td>
               <td class="num">2</td>
             </tr>
@@ -59471,7 +59456,7 @@
               <td><code>GREENBRAE CRCT</code></td>
               <td>Greenbrae Crct</td>
               <td>Greenbrae Circuit</td>
-              <td><code>residential</code></td>
+              <td><code>tertiary</code></td>
               <td class="num">3</td>
               <td class="num">4</td>
             </tr>
@@ -59750,7 +59735,7 @@
               <td><code>GREENWIN VILLAGE RD</code></td>
               <td>Greenwin Village Rd</td>
               <td>Greenwin Village Road</td>
-              <td><code>residential</code></td>
+              <td><code>tertiary</code></td>
               <td class="num">7</td>
               <td class="num">5</td>
             </tr>
@@ -60399,7 +60384,7 @@
               <td>Guildwood Pkwy</td>
               <td>Guildwood Parkway</td>
               <td><code>tertiary</code></td>
-              <td class="num">22</td>
+              <td class="num">21</td>
               <td class="num">10</td>
             </tr>
             
@@ -61001,7 +60986,7 @@
               <td><code>HAMBLY AVE</code></td>
               <td>Hambly Ave</td>
               <td>Hambly Avenue</td>
-              <td><code>residential</code></td>
+              <td><code>tertiary</code></td>
               <td class="num">1</td>
               <td class="num">1</td>
             </tr>
@@ -61416,7 +61401,7 @@
               <td>Harlandale Ave</td>
               <td>Harlandale Avenue</td>
               <td><code>residential</code></td>
-              <td class="num">8</td>
+              <td class="num">7</td>
               <td class="num">3</td>
             </tr>
             
@@ -62009,9 +61994,9 @@
               <td><code>HAVENDALE RD</code></td>
               <td>Havendale Rd</td>
               <td>Havendale Road</td>
-              <td><code>residential</code></td>
+              <td><code>tertiary</code></td>
               <td class="num">10</td>
-              <td class="num">3</td>
+              <td class="num">4</td>
             </tr>
             
             <tr class="selectable" data-norm="HAVENLEA RD" data-kind="matched" data-letter="H">
@@ -63305,9 +63290,9 @@
               <td><code>HIGHCASTLE RD</code></td>
               <td>Highcastle Rd</td>
               <td>Highcastle Road</td>
-              <td><code>residential</code></td>
+              <td><code>tertiary</code></td>
               <td class="num">5</td>
-              <td class="num">2</td>
+              <td class="num">3</td>
             </tr>
             
             <tr class="selectable" data-norm="HIGHCLIFF CRES" data-kind="matched" data-letter="H">
@@ -63485,7 +63470,7 @@
               <td><code>HILL CRES</code></td>
               <td>Hill Cres</td>
               <td>Hill Crescent</td>
-              <td><code>residential</code></td>
+              <td><code>tertiary</code></td>
               <td class="num">9</td>
               <td class="num">5</td>
             </tr>
@@ -64079,7 +64064,7 @@
               <td><code>HOLLIS AVE</code></td>
               <td>Hollis Ave</td>
               <td>Hollis Avenue</td>
-              <td><code>residential</code></td>
+              <td><code>tertiary</code></td>
               <td class="num">10</td>
               <td class="num">1</td>
             </tr>
@@ -65618,7 +65603,7 @@
               <td><code>IDAGROVE GTE</code></td>
               <td>Idagrove Gt</td>
               <td>Idagrove Gate</td>
-              <td><code>residential</code></td>
+              <td><code>tertiary</code></td>
               <td class="num">1</td>
               <td class="num">1</td>
             </tr>
@@ -66034,7 +66019,7 @@
               <td>Inverdon Road</td>
               <td><code>residential</code></td>
               <td class="num">8</td>
-              <td class="num">6</td>
+              <td class="num">8</td>
             </tr>
             
             <tr class="selectable" data-norm="INVERGORDON AVE" data-kind="matched" data-letter="I">
@@ -66968,7 +66953,7 @@
               <td><code>JEDBURGH RD</code></td>
               <td>Jedburgh Rd</td>
               <td>Jedburgh Road</td>
-              <td><code>residential</code></td>
+              <td><code>tertiary</code></td>
               <td class="num">13</td>
               <td class="num">2</td>
             </tr>
@@ -68499,7 +68484,7 @@
               <td>Kennedy Rd</td>
               <td>Kennedy Road</td>
               <td><code>secondary</code></td>
-              <td class="num">88</td>
+              <td class="num">91</td>
               <td class="num">211</td>
             </tr>
             
@@ -69571,7 +69556,7 @@
               <td>Kingston Road</td>
               <td><code>primary</code></td>
               <td class="num">179</td>
-              <td class="num">259</td>
+              <td class="num">257</td>
             </tr>
             
             <tr class="selectable" data-norm="KINGSVIEW BLVD" data-kind="matched" data-letter="K">
@@ -70524,7 +70509,7 @@
               <td>Laird Dr</td>
               <td>Laird Drive</td>
               <td><code>secondary</code></td>
-              <td class="num">21</td>
+              <td class="num">20</td>
               <td class="num">26</td>
             </tr>
             
@@ -71424,7 +71409,7 @@
               <td>Lauder Ave</td>
               <td>Lauder Avenue</td>
               <td><code>residential</code></td>
-              <td class="num">20</td>
+              <td class="num">19</td>
               <td class="num">5</td>
             </tr>
             
@@ -71713,7 +71698,7 @@
               <td>Lawrence Avenue East</td>
               <td><code>residential</code></td>
               <td class="num">178</td>
-              <td class="num">336</td>
+              <td class="num">337</td>
             </tr>
             
             <tr class="selectable" data-norm="LAWRENCE AVE W" data-kind="matched" data-letter="L">
@@ -72478,7 +72463,7 @@
               <td>Leslie Street</td>
               <td><code>residential</code></td>
               <td class="num">109</td>
-              <td class="num">193</td>
+              <td class="num">196</td>
             </tr>
             
             <tr class="selectable" data-norm="LESMAR DR" data-kind="matched" data-letter="L">
@@ -75167,7 +75152,7 @@
               <td><code>MACK AVE</code></td>
               <td>Mack Ave</td>
               <td>Mack Avenue</td>
-              <td><code>residential</code></td>
+              <td><code>tertiary</code></td>
               <td class="num">6</td>
               <td class="num">7</td>
             </tr>
@@ -75618,7 +75603,7 @@
               <td>Malcolm Rd</td>
               <td>Malcolm Road</td>
               <td><code>residential</code></td>
-              <td class="num">3</td>
+              <td class="num">2</td>
               <td class="num">2</td>
             </tr>
             
@@ -76708,7 +76693,7 @@
               <td>Markham Road</td>
               <td><code>primary</code></td>
               <td class="num">65</td>
-              <td class="num">226</td>
+              <td class="num">227</td>
             </tr>
             
             <tr class="selectable" data-norm="MARKHAM ST" data-kind="matched" data-letter="M">
@@ -77023,7 +77008,7 @@
               <td>Martin Grove Road</td>
               <td><code>secondary</code></td>
               <td class="num">87</td>
-              <td class="num">187</td>
+              <td class="num">189</td>
             </tr>
             
             <tr class="selectable" data-norm="MARTIN RD" data-kind="matched" data-letter="M">
@@ -77183,9 +77168,9 @@
               <td><code>MASON RD</code></td>
               <td>Mason Rd</td>
               <td>Mason Road</td>
-              <td><code>residential</code></td>
+              <td><code>tertiary</code></td>
               <td class="num">6</td>
-              <td class="num">3</td>
+              <td class="num">2</td>
             </tr>
             
             <tr class="selectable" data-norm="MASSEY SQ" data-kind="matched" data-letter="M">
@@ -77770,7 +77755,7 @@
               <td>McCowan Road</td>
               <td><code>secondary</code></td>
               <td class="num">88</td>
-              <td class="num">147</td>
+              <td class="num">148</td>
             </tr>
             
             <tr class="selectable" data-norm="MCCULLEY ST" data-kind="matched" data-letter="M">
@@ -78398,7 +78383,7 @@
               <td><code>MEDULLA AVE</code></td>
               <td>Medulla Ave</td>
               <td>Medulla Avenue</td>
-              <td><code>residential</code></td>
+              <td><code>unclassified</code></td>
               <td class="num">2</td>
               <td class="num">2</td>
             </tr>
@@ -78497,7 +78482,7 @@
               <td><code>MELFORD DR</code></td>
               <td>Melford Dr</td>
               <td>Melford Drive</td>
-              <td><code>tertiary</code></td>
+              <td><code>unclassified</code></td>
               <td class="num">2</td>
               <td class="num">1</td>
             </tr>
@@ -78515,7 +78500,7 @@
               <td><code>MELHAM CT</code></td>
               <td>Melham Crt</td>
               <td>Melham Court</td>
-              <td><code>residential</code></td>
+              <td><code>unclassified</code></td>
               <td class="num">1</td>
               <td class="num">1</td>
             </tr>
@@ -80578,7 +80563,7 @@
               <td>Moriyama Drive</td>
               <td><code>tertiary</code></td>
               <td class="num">8</td>
-              <td class="num">5</td>
+              <td class="num">6</td>
             </tr>
             
             <tr class="selectable" data-norm="MORLAND RD" data-kind="matched" data-letter="M">
@@ -81908,7 +81893,7 @@
               <td><code>NAVY WHARF CT</code></td>
               <td>Navy Wharf Crt</td>
               <td>Navy Wharf Court</td>
-              <td><code>residential</code></td>
+              <td><code>tertiary</code></td>
               <td class="num">2</td>
               <td class="num">4</td>
             </tr>
@@ -83520,7 +83505,7 @@
               <td>Nursewood Rd</td>
               <td>Nursewood Road</td>
               <td><code>residential</code></td>
-              <td class="num">2</td>
+              <td class="num">1</td>
               <td class="num">1</td>
             </tr>
             
@@ -83710,7 +83695,7 @@
               <td>Oakmeadow Boulevard</td>
               <td><code>residential</code></td>
               <td class="num">13</td>
-              <td class="num">3</td>
+              <td class="num">5</td>
             </tr>
             
             <tr class="selectable" data-norm="OAKMOUNT RD" data-kind="matched" data-letter="O">
@@ -85581,7 +85566,7 @@
               <td>Pan Am Dr</td>
               <td>Pan Am Drive</td>
               <td><code>unclassified</code></td>
-              <td class="num">2</td>
+              <td class="num">3</td>
               <td class="num">5</td>
             </tr>
             
@@ -86212,7 +86197,7 @@
               <td>Patricia Avenue</td>
               <td><code>residential</code></td>
               <td class="num">15</td>
-              <td class="num">6</td>
+              <td class="num">5</td>
             </tr>
             
             <tr class="selectable" data-norm="PATRICIA DR" data-kind="matched" data-letter="P">
@@ -86293,7 +86278,7 @@
               <td>Paul Lane Gardens</td>
               <td><code>residential</code></td>
               <td class="num">3</td>
-              <td class="num">2</td>
+              <td class="num">1</td>
             </tr>
             
             <tr class="selectable" data-norm="PAUL MARKWAY" data-kind="matched" data-letter="P">
@@ -86617,7 +86602,7 @@
               <td>Peckham Avenue</td>
               <td><code>residential</code></td>
               <td class="num">10</td>
-              <td class="num">4</td>
+              <td class="num">5</td>
             </tr>
             
             <tr class="selectable" data-norm="PEDIGREE MEWS" data-kind="matched" data-letter="P">
@@ -89515,7 +89500,7 @@
               <td>Progress Avenue</td>
               <td><code>construction</code></td>
               <td class="num">35</td>
-              <td class="num">102</td>
+              <td class="num">100</td>
             </tr>
             
             <tr class="selectable" data-norm="PROHIBITION LN" data-kind="matched" data-letter="P">
@@ -89956,7 +89941,7 @@
               <td>Queen Street West</td>
               <td><code>secondary</code></td>
               <td class="num">74</td>
-              <td class="num">44</td>
+              <td class="num">45</td>
             </tr>
             
             <tr class="selectable" data-norm="QUEEN VICTORIA ST" data-kind="matched" data-letter="Q">
@@ -94265,7 +94250,7 @@
               <td><code>ROUGE RIVER DR</code></td>
               <td>Rouge River Dr</td>
               <td>Rouge River Drive</td>
-              <td><code>residential</code></td>
+              <td><code>tertiary</code></td>
               <td class="num">12</td>
               <td class="num">4</td>
             </tr>
@@ -96434,7 +96419,7 @@
               <td><code>SCARDEN AVE</code></td>
               <td>Scarden Ave</td>
               <td>Scarden Avenue</td>
-              <td><code>residential</code></td>
+              <td><code>tertiary</code></td>
               <td class="num">7</td>
               <td class="num">4</td>
             </tr>
@@ -97138,7 +97123,7 @@
               <td>Sentinel Road</td>
               <td><code>tertiary</code></td>
               <td class="num">29</td>
-              <td class="num">38</td>
+              <td class="num">39</td>
             </tr>
             
             <tr class="selectable" data-norm="SEPIA DR" data-kind="matched" data-letter="S">
@@ -97174,7 +97159,7 @@
               <td>Service Road</td>
               <td><code>residential</code></td>
               <td class="num">5</td>
-              <td class="num">8</td>
+              <td class="num">6</td>
             </tr>
             
             <tr class="selectable" data-norm="SERVINGTON CRES" data-kind="matched" data-letter="S">
@@ -97964,9 +97949,9 @@
               <td><code>SHERMOUNT AVE</code></td>
               <td>Shermount Ave</td>
               <td>Shermount Avenue</td>
-              <td><code>tertiary</code></td>
+              <td><code>residential</code></td>
               <td class="num">11</td>
-              <td class="num">6</td>
+              <td class="num">7</td>
             </tr>
             
             <tr class="selectable" data-norm="SHERRY RD" data-kind="matched" data-letter="S">
@@ -99782,7 +99767,7 @@
               <td><code>SOUTHWOOD DR</code></td>
               <td>Southwood Dr</td>
               <td>Southwood Drive</td>
-              <td><code>residential</code></td>
+              <td><code>tertiary</code></td>
               <td class="num">7</td>
               <td class="num">4</td>
             </tr>
@@ -99793,7 +99778,7 @@
               <td>Spadina Avenue</td>
               <td><code>primary</code></td>
               <td class="num">51</td>
-              <td class="num">66</td>
+              <td class="num">64</td>
             </tr>
             
             <tr class="selectable" data-norm="SPADINA CRES" data-kind="matched" data-letter="S">
@@ -100501,10 +100486,10 @@
             <tr class="selectable" data-norm="ST HELENS AVE" data-kind="matched" data-letter="S">
               <td><code>ST HELENS AVE</code></td>
               <td>St Helen&#39;s Ave</td>
-              <td>St. Helens Avenue</td>
-              <td><code>pedestrian</code></td>
+              <td>Saint Helens Avenue</td>
+              <td><code>residential</code></td>
               <td class="num">8</td>
-              <td class="num">4</td>
+              <td class="num">3</td>
             </tr>
             
             <tr class="selectable" data-norm="ST HILDAS AVE" data-kind="matched" data-letter="S">
@@ -100808,7 +100793,7 @@
               <td><code>ST REGIS CRES</code></td>
               <td>St Regis Cres</td>
               <td>St Regis Crescent</td>
-              <td><code>unclassified</code></td>
+              <td><code>tertiary</code></td>
               <td class="num">3</td>
               <td class="num">1</td>
             </tr>
@@ -100817,7 +100802,7 @@
               <td><code>ST REGIS CRES N</code></td>
               <td>St Regis Cres N</td>
               <td>St Regis Crescent North</td>
-              <td><code>unclassified</code></td>
+              <td><code>tertiary</code></td>
               <td class="num">2</td>
               <td class="num">2</td>
             </tr>
@@ -101458,7 +101443,7 @@
               <td>Sterling Road</td>
               <td><code>residential</code></td>
               <td class="num">5</td>
-              <td class="num">7</td>
+              <td class="num">8</td>
             </tr>
             
             <tr class="selectable" data-norm="STEVE PODBORSKI RD" data-kind="matched" data-letter="S">
@@ -102069,7 +102054,7 @@
               <td>Strathgowan Ave</td>
               <td>Strathgowan Avenue</td>
               <td><code>residential</code></td>
-              <td class="num">6</td>
+              <td class="num">5</td>
               <td class="num">4</td>
             </tr>
             
@@ -103535,7 +103520,7 @@
               <td><code>TANGIERS RD</code></td>
               <td>Tangiers Rd</td>
               <td>Tangiers Road</td>
-              <td><code>unclassified</code></td>
+              <td><code>tertiary</code></td>
               <td class="num">7</td>
               <td class="num">10</td>
             </tr>
@@ -103652,7 +103637,7 @@
               <td><code>TAPESTRY LN</code></td>
               <td>Tapestry Lane</td>
               <td>Tapestry Lane</td>
-              <td><code>residential</code></td>
+              <td><code>service</code></td>
               <td class="num">3</td>
               <td class="num">2</td>
             </tr>
@@ -103709,6 +103694,15 @@
               <td><code>residential</code></td>
               <td class="num">3</td>
               <td class="num">3</td>
+            </tr>
+            
+            <tr class="selectable" data-norm="TARMOLA PK CT" data-kind="matched" data-letter="T">
+              <td><code>TARMOLA PK CT</code></td>
+              <td>Tarmola Park Crt <span class="pill pending">Pending</span></td>
+              <td>Tarmola Park Court</td>
+              <td><code>residential</code></td>
+              <td class="num">1</td>
+              <td class="num">2</td>
             </tr>
             
             <tr class="selectable" data-norm="TARRAGONA BLVD" data-kind="matched" data-letter="T">
@@ -105848,7 +105842,7 @@
               <td><code>TORRESDALE AVE</code></td>
               <td>Torresdale Ave</td>
               <td>Torresdale Avenue</td>
-              <td><code>residential</code></td>
+              <td><code>tertiary</code></td>
               <td class="num">16</td>
               <td class="num">10</td>
             </tr>
@@ -106741,7 +106735,7 @@
               <td>Truman Road</td>
               <td><code>residential</code></td>
               <td class="num">3</td>
-              <td class="num">3</td>
+              <td class="num">2</td>
             </tr>
             
             <tr class="selectable" data-norm="TRUMPETER ST" data-kind="matched" data-letter="T">
@@ -107018,7 +107012,7 @@
               <td><code>TUSCAN GTE</code></td>
               <td>Tuscan Gt</td>
               <td>Tuscan Gate</td>
-              <td><code>unclassified</code></td>
+              <td><code>tertiary</code></td>
               <td class="num">1</td>
               <td class="num">1</td>
             </tr>
@@ -108019,7 +108013,7 @@
               <td>Vanauley Street</td>
               <td><code>residential</code></td>
               <td class="num">3</td>
-              <td class="num">2</td>
+              <td class="num">1</td>
             </tr>
             
             <tr class="selectable" data-norm="VANAULEY WALK" data-kind="matched" data-letter="V">
@@ -108908,7 +108902,7 @@
               <td><code>VILLAGE GTE</code></td>
               <td>Village Gt</td>
               <td>Village Gate</td>
-              <td><code>residential</code></td>
+              <td><code>tertiary</code></td>
               <td class="num">1</td>
               <td class="num">1</td>
             </tr>
@@ -109045,7 +109039,7 @@
               <td>Vitti Street</td>
               <td><code>unclassified</code></td>
               <td class="num">1</td>
-              <td class="num">3</td>
+              <td class="num">2</td>
             </tr>
             
             <tr class="selectable" data-norm="VIVIAN RD" data-kind="matched" data-letter="V">
@@ -109153,7 +109147,7 @@
               <td>West Hill Drive</td>
               <td><code>residential</code></td>
               <td class="num">3</td>
-              <td class="num">3</td>
+              <td class="num">4</td>
             </tr>
             
             <tr class="selectable" data-norm="W LODGE AVE" data-kind="matched" data-letter="W">
@@ -111698,7 +111692,7 @@
               <td><code>WICKWARE GTE</code></td>
               <td>Wickware Gt</td>
               <td>Wickware Gate</td>
-              <td><code>tertiary</code></td>
+              <td><code>unclassified</code></td>
               <td class="num">1</td>
               <td class="num">2</td>
             </tr>
@@ -114130,7 +114124,7 @@
               <td>Yonge Street</td>
               <td><code>primary</code></td>
               <td class="num">214</td>
-              <td class="num">302</td>
+              <td class="num">305</td>
             </tr>
             
             <tr class="selectable" data-norm="YORE RD" data-kind="matched" data-letter="Y">
@@ -114419,6 +114413,15 @@
               <td><code>service</code></td>
               <td class="num">1</td>
               <td class="num">2</td>
+            </tr>
+            
+            <tr class="selectable" data-norm="ZACHARY CT" data-kind="matched" data-letter="Z">
+              <td><code>ZACHARY CT</code></td>
+              <td>Zachary Crt</td>
+              <td>Zachary Court</td>
+              <td><code>residential</code></td>
+              <td class="num">2</td>
+              <td class="num">1</td>
             </tr>
             
             <tr class="selectable" data-norm="ZAHARIAS CT" data-kind="matched" data-letter="Z">
